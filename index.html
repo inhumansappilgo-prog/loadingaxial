@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <base target="_top">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#050305"
+    >
+
+    <meta
+        name="color-scheme"
+        content="dark"
+    >
+
+    <meta
+        name="description"
+        content="Arquivo recuperado da Terra Axial."
+    >
+
+    <title>Terra Axial | Arquivo Recuperado</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;600;700&family=Oswald:wght@300;400;500;600;700&family=Share+Tech+Mono&family=Teko:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="./assets/css/axial-core.css">
+    <link rel="stylesheet" href="./assets/css/axial-loading.css">
+</head>
+
+<body>
+    <main
+        class="axial-intro"
+        id="axialIntro"
+        aria-label="Abertura cinematográfica da Terra Axial"
+    >
+        <!-- =====================================================
+             VÍDEOS CINEMATOGRÁFICOS
+
+             object-fit: contain preserva a proporção original.
+        ====================================================== -->
+
+        <div class="axial-media">
+            <video
+                class="axial-video axial-video--first is-active"
+                id="introVideoOne"
+                autoplay
+                muted
+                playsinline
+                preload="auto"
+                aria-label="Primeira cinemática da Terra Axial"
+            >
+                <source
+                    src="https://i.imgur.com/NNPyQOz.mp4"
+                    type="video/mp4"
+                >
+            </video>
+
+            <video
+                class="axial-video axial-video--second"
+                id="introVideoTwo"
+                muted
+                playsinline
+                preload="auto"
+                aria-label="Segunda cinemática da Terra Axial"
+            >
+                <source
+                    src="https://i.imgur.com/jVSx3N6.mp4"
+                    type="video/mp4"
+                >
+            </video>
+
+            <div
+                class="cinematic-transition"
+                id="cinematicTransition"
+                aria-hidden="true"
+            ></div>
+        </div>
+
+        <!-- FILTROS -->
+        <div class="filter-red" aria-hidden="true"></div>
+        <div class="filter-shadow" aria-hidden="true"></div>
+        <div class="filter-light" aria-hidden="true"></div>
+        <div class="filter-vignette" aria-hidden="true"></div>
+        <div class="filter-dust" aria-hidden="true"></div>
+        <div class="filter-flicker" aria-hidden="true"></div>
+        <div class="filter-glitch" aria-hidden="true"></div>
+        <div class="filter-scanlines" aria-hidden="true"></div>
+        <div class="filter-noise" aria-hidden="true"></div>
+
+        <!-- MOLDURA -->
+        <div class="axial-frame" aria-hidden="true"></div>
+
+        <div
+            class="axial-corner axial-corner--top-left"
+            aria-hidden="true"
+        ></div>
+
+        <div
+            class="axial-corner axial-corner--bottom-right"
+            aria-hidden="true"
+        ></div>
+
+        <!-- CABEÇALHO -->
+        <header class="system-header">
+            <div class="system-header__group">
+                <span class="system-signal"></span>
+
+                <span>AXIAL ARCHIVE OS</span>
+
+                <span class="system-header__separator">
+                    //
+                </span>
+
+                <span>TERMINAL JD-00</span>
+
+                <span class="system-header__separator">
+                    //
+                </span>
+
+                <span class="system-status">
+                    CONECTADO
+                </span>
+            </div>
+
+            <div class="system-header__group">
+                <span>TRANSMISSÃO RECUPERADA</span>
+
+                <span class="system-header__separator">
+                    //
+                </span>
+
+                <time id="systemClock">
+                    00:00:00
+                </time>
+            </div>
+        </header>
+
+        <!-- LOGO -->
+        <div class="axial-logo">
+            <img
+                src="https://i.imgur.com/Rrok7Tf.png"
+                alt="Terra Axial"
+                draggable="false"
+            >
+        </div>
+
+        <!-- FRASES -->
+        <section class="intro-stage">
+            <div
+                class="intro-copy"
+                aria-live="polite"
+                aria-atomic="true"
+            >
+                <p
+                    class="intro-phrase"
+                    data-text="O MUNDO NÃO TERMINOU."
+                >
+                    O mundo não terminou.
+                </p>
+
+                <p
+                    class="intro-phrase intro-phrase--accent"
+                    data-text="ELE FOI REORGANIZADO."
+                >
+                    Ele foi reorganizado.
+                </p>
+
+                <p
+                    class="intro-phrase"
+                    data-text="OS HERÓIS NÃO DESAPARECERAM."
+                >
+                    Os heróis não desapareceram.
+                </p>
+
+                <p
+                    class="intro-phrase"
+                    data-text="FORAM CATALOGADOS."
+                >
+                    Foram catalogados.
+                </p>
+
+                <p
+                    class="intro-phrase intro-phrase--accent"
+                    data-text="ARQUIVO DOS JOVENS DEFENSORES LOCALIZADO."
+                >
+                    Arquivo dos Jovens Defensores localizado.
+                </p>
+            </div>
+        </section>
+
+        <!-- RECUPERAÇÃO -->
+        <section
+            class="recovery-panel"
+            id="recoveryPanel"
+            aria-live="polite"
+        >
+            <div class="recovery-panel__header">
+                <span
+                    class="recovery-panel__message"
+                    id="recoveryMessage"
+                >
+                    Reconstruindo arquivo
+                </span>
+
+                <span
+                    class="recovery-panel__percentage"
+                    id="recoveryPercentage"
+                >
+                    000%
+                </span>
+            </div>
+
+            <div class="recovery-panel__track">
+                <div
+                    class="recovery-panel__bar"
+                    id="recoveryBar"
+                ></div>
+            </div>
+
+            <div class="recovery-panel__details">
+                <span>
+                    PROTOCOLO: DEFENSORES/REC-00
+                </span>
+
+                <span id="recoveryIntegrity">
+                    INTEGRIDADE 00.0%
+                </span>
+            </div>
+        </section>
+
+        <!-- BOTÃO -->
+        <section
+            class="access-panel"
+            id="accessPanel"
+        >
+            <span class="access-panel__code">
+                Acesso parcial concedido //
+                identidade do operador não reconhecida
+            </span>
+
+            <a
+                class="access-button"
+                id="accessButton"
+                href="https://universoaxial.tumblr.com/home"
+                target="_top"
+                rel="noopener"
+            >
+                Acessar o arquivo
+            </a>
+        </section>
+
+        <!-- RODAPÉ -->
+        <footer class="technical-footer">
+            <div>
+                ORIGEM:
+                <strong>
+                    TRANSMISSÃO NÃO IDENTIFICADA
+                </strong>
+            </div>
+
+            <div>
+                CANAL:
+                <strong>
+                    JOVENS DEFENSORES / 00-A
+                </strong>
+            </div>
+        </footer>
+
+        <!-- ÁUDIO -->
+        <button
+            class="audio-control"
+            id="audioControl"
+            type="button"
+            aria-label="Ativar o áudio da cinemática"
+            aria-pressed="false"
+        >
+            <span
+                class="audio-control__icon"
+                id="audioIcon"
+                aria-hidden="true"
+            >
+                ×
+            </span>
+
+            <span
+                class="audio-control__text"
+                id="audioText"
+            >
+                Ativar áudio
+            </span>
+        </button>
+
+        <!-- FALHA DE VÍDEO -->
+        <div
+            class="video-status"
+            id="videoStatus"
+            role="status"
+        >
+            Sinal de vídeo indisponível //
+            modo de contingência
+        </div>
+
+        <!-- FLASH DE SAÍDA -->
+        <div
+            class="page-flash"
+            id="pageFlash"
+            aria-hidden="true"
+        ></div>
+
+        <noscript>
+            <a
+                href="https://universoaxial.tumblr.com/home"
+                style="
+                    position: fixed;
+                    inset: 0;
+                    display: grid;
+                    place-items: center;
+                    color: white;
+                    background: #050305;
+                    font-family: sans-serif;
+                    z-index: 9999;
+                "
+            >
+                Acessar Terra Axial
+            </a>
+        </noscript>
+    </main>
+    <script src="./assets/js/axial-routes.js" defer></script>
+    <script src="./assets/js/axial-loading.js" defer></script>
+</body>
+</html>
